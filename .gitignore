@@ -1,0 +1,17 @@
+node_modules/
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+.DS_Store
+logs
+*.log
+pids
+*.pid
+*.seed
+.vscode/
+dist/
+coverage/
+/.idea/
+/.cache/
+test-results/
